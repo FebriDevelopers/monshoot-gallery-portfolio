@@ -652,10 +652,60 @@ footer {
 }
 
 /* ==========================================================================
-   OPTIMASI MEDIA QUERIES UNTUK SMARTPHONE (IPHONE & ANDROID)
+   PERBAIKAN NAVBAR MOBILE (IPHONE & ANDROID)
    ========================================================================== */
 
-/* 1. Tablet & Smartphone Layar Sedang/Besar (Max Width: 768px) */
+@media screen and (max-width: 768px) {
+      .navbar {
+            width: 95vw; /* Diperlebar agar ruang teks lebih lega */
+            padding: 0.5rem 0.75rem; /* Kurangi padding kiri-kanan container */
+            top: 0.75rem;
+      }
+
+      /* Pastikan elemen nav mengambil sisa ruang yang ada */
+      .navbar nav {
+            flex: 1;
+            overflow-x: auto; /* Jika layar sangat kecil, menu bisa di-scroll halus */
+            scrollbar-width: none; /* Sembunyikan scrollbar di Firefox */
+      }
+
+      .navbar nav::-webkit-scrollbar {
+            display: none; /* Sembunyikan scrollbar di Chrome/Safari */
+      }
+
+      .navbar nav ul {
+            gap: 0.25rem; /* Perkecil jarak antar menu */
+            justify-content: flex-end;
+            white-space: nowrap; /* Mencegah teks terpotong ke bawah */
+      }
+
+      .nav-link {
+            font-size: 0.7rem; /* Kecilkan ukuran font sedikit */
+            padding: 0.3rem 0.45rem; /* Kecilkan padding tombol menu */
+      }
+
+      .logo {
+            gap: 0.3rem;
+            flex-shrink: 0; /* Cegah logo tertekan saat layar sempit */
+      }
+
+      .logo-img {
+            width: 28px;
+            height: 28px;
+      }
+}
+
+/* Penyesuaian khusus HP berlayar sangat kecil (<= 380px seperti iPhone SE) */
+@media screen and (max-width: 380px) {
+      .navbar {
+            padding: 0.4rem 0.5rem;
+      }
+
+      .nav-link {
+            font-size: 0.65rem;
+            padding: 0.25rem 0.35rem;
+      }
+}
 @media screen and (max-width: 768px) {
       .container {
             width: 90%;
