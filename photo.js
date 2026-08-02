@@ -3,7 +3,7 @@ const galleryJsonString = `[
   {
     "id": 1,
     "url": "./source/gallery/portfolio-galery1.jpg",
-    "description": "Dance hsbl"
+    "description": "Senja di Pesisir Pantai Selatan - Eksposur Panjang."
   },
   {
     "id": 2,
@@ -28,6 +28,21 @@ const galleryJsonString = `[
   {
     "id": 6,
     "url": "https://picsum.photos/600/850?random=6",
+    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
+  },
+  {
+    "id": 7,
+    "url": "https://picsum.photos/600/850?random=7",
+    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
+  },
+  {
+    "id": 8,
+    "url": "https://picsum.photos/600/850?random=8",
+    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
+  },
+  {
+    "id": 9,
+    "url": "https://picsum.photos/600/850?random=9",
     "description": "Lampu Kota Malam Hari (Bokeh Effect)."
   }
 ]`;

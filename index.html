@@ -224,6 +224,7 @@
                                                 >
                                           </div>
                                     </a>
+
                                     <a
                                           href="https://wa.me/6281373570172?text=Halo,%20saya%20tertarik%20dengan%20layanan%20fotografi%20Anda."
                                           class="contact-card"
@@ -275,8 +276,8 @@
                                                       >Studio / Lokasi:</strong
                                                 >
                                                 <p>
-                                                      Jakarta Selatan, DKI
-                                                      Jakarta, Indonesia
+                                                      Riau, Kota Dumai (alamat
+                                                      lohh man!), Indonesia
                                                 </p>
                                           </div>
                                     </div>
@@ -300,10 +301,16 @@
                         <div class="contact-form-container">
                               <h3>Kirim Pesan</h3>
                               <form
-                                    action="#"
-                                    method="POST"
+                                    action="https://script.google.com/macros/s/AKfycbzXDyebCZ627B_dj0rKc4G4axlzwBDCD966t519Rhg/dev"
+                                    id="contact-form"
                                     class="contact-form"
+                                    method="post"
                               >
+                                    <input
+                                          type="hidden"
+                                          id="redirectUrl"
+                                          name="redirectUrl"
+                                    />
                                     <div class="form-group">
                                           <label for="name">Nama Lengkap</label>
                                           <input
@@ -365,7 +372,11 @@
                                           ></textarea>
                                     </div>
 
-                                    <button type="submit" class="btn-submit">
+                                    <button
+                                          type="submit"
+                                          class="btn-submit"
+                                          onclick="validateForm()"
+                                    >
                                           <span>Kirim Pesan</span>
                                           <span
                                                 class="material-symbols-outlined"
@@ -411,6 +422,10 @@
                         >dark_mode</span
                   >
             </button>
+            <script>
+                  document.getElementById("redirectUrl").value =
+                        window.location.href;
+            </script>
             <script src="./photo.js"></script>
             <script src="script.js"></script>
       </body>

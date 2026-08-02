@@ -112,3 +112,13 @@ themeToggleBtn.addEventListener("click", () => {
             Logo.src = "./source/monshoot-logo-light.jpg";
       }
 });
+// validate form
+function validateForm() {
+      const email = document.getElementById("email").value;
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+            alert("Email tidak valid!");
+            return false;
+      }
+      return true;
+}
