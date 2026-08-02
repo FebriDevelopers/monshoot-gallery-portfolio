@@ -652,16 +652,25 @@ footer {
 }
 
 /* ==========================================================================
-   RESPONSIF MOBILE
+   OPTIMASI MEDIA QUERIES UNTUK SMARTPHONE (IPHONE & ANDROID)
    ========================================================================== */
-@media (max-width: 768px) {
+
+/* 1. Tablet & Smartphone Layar Sedang/Besar (Max Width: 768px) */
+@media screen and (max-width: 768px) {
+      .container {
+            width: 90%;
+            padding: 2.5rem 0;
+      }
+
+      /* Navbar Responsif Mobile */
       .navbar {
-            width: 90vw;
-            padding: 0.6rem 1.2rem;
+            width: 92vw;
+            padding: 0.5rem 1rem;
+            top: 0.75rem;
       }
 
       .navbar nav ul {
-            gap: 0.5rem;
+            gap: 0.3rem;
       }
 
       .nav-link {
@@ -670,26 +679,92 @@ footer {
       }
 
       .logo-text {
-            display: none;
+            display: none; /* Menyembunyikan teks logo jika layar sempit */
       }
 
-      .about-grid {
-            flex-direction: column;
-      }
-
-      .masonry-grid {
-            column-count: 1; /* Single Column di Mobile */
-      }
-
-      .portfolio-container {
-            grid-template-columns: 1fr;
-            min-height: auto;
+      /* Hero Section Adjustments */
+      .hero {
+            /* Memperbaiki bugs heightvh di Safari iOS */
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            padding: 0 1.5rem;
       }
 
       .hero-content h1 {
             font-size: 2rem;
+            line-height: 1.3;
       }
+
+      .hero-sub {
+            font-size: 0.95rem;
+      }
+
+      /* Layout Grids ke Single Column */
+      .about-grid,
+      .portfolio-container,
       .contact-wrapper {
             grid-template-columns: 1fr;
+            flex-direction: column;
+            gap: 1.5rem;
+      }
+
+      /* Gallery Layout Masonry */
+      .masonry-grid {
+            column-count: 1; /* 1 kolom untuk hp */
+      }
+
+      /* Floating Button Adjustments */
+      .floating-theme-btn {
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: 45px;
+            height: 45px;
+      }
+}
+
+/* 2. Smartphone Kecil (iPhone SE, iPhone Mini, Android Ukuran Kecil <= 480px) */
+@media screen and (max-width: 480px) {
+      .navbar {
+            border-radius: 25px; /* Menyesuaikan sudut untuk layar mini */
+      }
+
+      .nav-link {
+            font-size: 0.7rem;
+            padding: 0.25rem 0.4rem;
+      }
+
+      .hero-content h1 {
+            font-size: 1.6rem;
+      }
+
+      .section-title {
+            font-size: 1.5rem;
+      }
+
+      .portfolio-card,
+      .contact-form-container {
+            padding: 1.25rem;
+      }
+
+      .modal-content-wrapper {
+            padding: 1rem;
+            width: 95%;
+      }
+}
+
+/* 3. Penanganan Khusus Tampilan Layar iPhone (Retina Display & Safe Area Notch/Dynamic Island) */
+@supports (-webkit-touch-callout: none) {
+      /* Mengatasi viewport height bug di iOS Safari */
+      .hero {
+            height: -webkit-fill-available;
+      }
+
+      /* Penyesuaian jarak aman (Safe Area) untuk iPhone ber-Notch/Dynamic Island */
+      .navbar {
+            top: calc(0.75rem + env(safe-area-inset-top));
+      }
+
+      body {
+            padding-bottom: env(safe-area-inset-bottom);
       }
 }
