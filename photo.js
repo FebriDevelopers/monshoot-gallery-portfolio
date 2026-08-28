@@ -2,47 +2,77 @@
 const galleryJsonString = `[
   {
     "id": 1,
-    "url": "./source/gallery/portfolio-galery1.jpg",
-    "description": "Senja di Pesisir Pantai Selatan - Eksposur Panjang."
-  },
+    "url": "./source/gallery/P_Gallery_01.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"
+      },
   {
     "id": 2,
-    "url": "https://picsum.photos/600/500?random=2",
-    "description": "Kabut Pagi di Perkebunan Teh Parahyangan."
+    "url": "./source/gallery/P_Gallery_02.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"
   },
   {
     "id": 3,
-    "url": "https://picsum.photos/600/900?random=3",
-    "description": "Arsitektur Minimalis Perkotaan Modern."
+    "url": "./source/gallery/P_Gallery_03.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"
   },
   {
     "id": 4,
-    "url": "https://picsum.photos/600/600?random=4",
-    "description": "Potret Jalanan: Nuansa Hitam Putih Kota."
+    "url": "./source/gallery/P_Gallery_04.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"
   },
   {
     "id": 5,
-    "url": "https://picsum.photos/600/750?random=5",
-    "description": "Detail Tekstur Dedaunan Musim Gugur."
-  },
+    "url": "./source/gallery/P_Gallery_05.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya" 
+    },
   {
     "id": 6,
-    "url": "https://picsum.photos/600/850?random=6",
-    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
-  },
+    "url": "./source/gallery/P_Gallery_06.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
   {
     "id": 7,
-    "url": "https://picsum.photos/600/850?random=7",
-    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
-  },
+    "url": "./source/gallery/P_Gallery_07.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
   {
     "id": 8,
-    "url": "https://picsum.photos/600/850?random=8",
-    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
-  },
+    "url": "./source/gallery/P_Gallery_08.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
   {
     "id": 9,
-    "url": "https://picsum.photos/600/850?random=9",
-    "description": "Lampu Kota Malam Hari (Bokeh Effect)."
-  }
+    "url": "./source/gallery/P_Gallery_09.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 10,
+    "url": "./source/gallery/P_Gallery_10.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 11,
+    "url": "./source/gallery/P_Gallery_11.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 12,
+    "url": "./source/gallery/P_Gallery_12.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 13,
+    "url": "./source/gallery/P_Gallery_13.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 14,
+    "url": "./source/gallery/P_Gallery_14.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    },
+  {
+    "id": 15,
+    "url": "./source/gallery/P_Gallery_15.JPG",
+    "description": "Sanggar Sri Budaya @SanggarSribudaya"  
+    }
 ]`;
