@@ -818,3 +818,143 @@ footer {
             padding-bottom: env(safe-area-inset-bottom);
       }
 }
+/* ==========================================================================
+   RESPONSIVE LAYOUT & MEDIA QUERIES
+   ========================================================================== */
+
+/* Laptops & Tablets (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+      .container {
+            width: 90%;
+      }
+      .navbar {
+            width: 85vw;
+      }
+      .masonry-grid {
+            column-count: 2; /* Bridges the gap between 3-col PC and 1-col mobile */
+      }
+      .about-grid,
+      .portfolio-container,
+      .contact-wrapper {
+            gap: 2rem;
+      }
+}
+
+/* Tablets & Large Smartphones (max-width: 768px) */
+@media screen and (max-width: 768px) {
+      .container {
+            width: 92%;
+            padding: 2.5rem 0;
+      }
+      .navbar {
+            width: 95vw;
+            padding: 0.5rem 0.75rem;
+            top: 0.75rem;
+      }
+      .navbar nav {
+            flex: 1;
+            overflow-x: auto;
+            scrollbar-width: none;
+      }
+      .navbar nav::-webkit-scrollbar {
+            display: none;
+      }
+      .navbar nav ul {
+            gap: 0.3rem;
+            justify-content: flex-end;
+            white-space: nowrap;
+      }
+      .nav-link {
+            font-size: 0.75rem;
+            padding: 0.3rem 0.5rem;
+      }
+      .logo {
+            gap: 0.3rem;
+            flex-shrink: 0;
+      }
+      .logo-img {
+            width: 28px;
+            height: 28px;
+      }
+      .logo-text {
+            display: none;
+      }
+      .hero {
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            padding: 0 1.5rem;
+      }
+      .hero-content h1 {
+            font-size: 2rem;
+            line-height: 1.3;
+      }
+      .hero-sub {
+            font-size: 0.95rem;
+      }
+      /* Layout Grids to Single Column */
+      .about-grid,
+      .portfolio-container,
+      .contact-wrapper {
+            grid-template-columns: 1fr;
+            flex-direction: column;
+            gap: 1.5rem;
+      }
+      .masonry-grid {
+            column-count: 1;
+      }
+      .floating-theme-btn {
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: 45px;
+            height: 45px;
+      }
+}
+
+/* Smartphones (max-width: 480px) */
+@media screen and (max-width: 480px) {
+      .navbar {
+            border-radius: 25px;
+      }
+      .nav-link {
+            font-size: 0.7rem;
+            padding: 0.25rem 0.4rem;
+      }
+      .hero-content h1 {
+            font-size: 1.6rem;
+      }
+      .section-title {
+            font-size: 1.5rem;
+      }
+      .portfolio-card,
+      .contact-form-container {
+            padding: 1.25rem;
+      }
+      .modal-content-wrapper {
+            padding: 1rem;
+            width: 95%;
+      }
+}
+
+/* Small Smartphones (max-width: 380px) */
+@media screen and (max-width: 380px) {
+      .navbar {
+            padding: 0.4rem 0.5rem;
+      }
+      .nav-link {
+            font-size: 0.65rem;
+            padding: 0.25rem 0.35rem;
+      }
+}
+
+/* iOS Safe Area & Viewport Fixes */
+@supports (-webkit-touch-callout: none) {
+      .hero {
+            height: -webkit-fill-available;
+      }
+      .navbar {
+            top: calc(0.75rem + env(safe-area-inset-top));
+      }
+      body {
+            padding-bottom: env(safe-area-inset-bottom);
+      }
+}
