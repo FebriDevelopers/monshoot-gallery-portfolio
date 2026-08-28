@@ -958,3 +958,35 @@ footer {
             padding-bottom: env(safe-area-inset-bottom);
       }
 }
+/* ==========================================================================
+   3. GALLERY SECTION (FIXED RESPONSIVE SIZING)
+   ========================================================================== */
+.masonry-grid {
+      column-count: 3;
+      column-gap: 1.5rem;
+      width: 100%;
+      max-width: 100%; /* Prevents grid overflow */
+}
+
+.gallery-item {
+      break-inside: avoid;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      overflow: hidden; /* Clips any wide content escaping the card bounds */
+      cursor: pointer;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      width: 100%; /* Keeps item confined to its column width */
+      max-width: 100%;
+      transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+      width: 100%;
+      max-width: 100%; /* Prevents wide images from bursting parent elements */
+      height: auto;
+      display: block;
+      object-fit: cover; /* Maintains proper aspect ratios inside the frame */
+}
