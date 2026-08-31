@@ -38,6 +38,7 @@
             />
             <!-- Custom CSS -->
             <link rel="stylesheet" href="./source/style.css" />
+            <link rel="stylesheet" href="./source/secure_style.css" />
       </head>
       <body>
             <!-- Floating Header Floating 3/4 VW -->
@@ -79,7 +80,11 @@
                         </ul>
                   </nav>
             </header>
-
+            <!-- TOAST -->
+            <div class="toast" id="toast">
+                  Gunakan Fitur Download Yang Sudah di Sediakan
+            </div>
+            <!--  -->
             <!-- 1. HOME SECTION -->
             <section id="home" class="hero section-pop">
                   <div class="hero-content">
@@ -308,7 +313,7 @@
                         <div class="contact-form-container">
                               <h3>Kirim Pesan</h3>
                               <form
-                                    action="https://script.google.com/macros/s/AKfycbzntkKiNvj-WsA5OpGyGEagoo-cPfxw7x3G_TIZQXVRMYWdVw_aQbSbx6MpIiCTek_e/exec"
+                                    action="https://script.google.com/macros/s/AKfycbzPfEtyGls2v_63xIg810kmn0uDL3-6kNvbZ3Omogpqv7WLXp37afKip8y-PLjG8EXs/exec"
                                     id="contact-form"
                                     class="contact-form"
                                     method="post"
@@ -325,6 +330,8 @@
                                                 id="name"
                                                 name="name"
                                                 placeholder="Masukkan nama Anda"
+                                                maxlength="20"
+                                                minlength="3"
                                                 required
                                           />
                                     </div>
@@ -336,6 +343,8 @@
                                                 id="email"
                                                 name="email"
                                                 placeholder="nama@email.com"
+                                                maxlength="50"
+                                                minlength="10"
                                                 required
                                           />
                                     </div>
@@ -374,6 +383,21 @@
                                                 </option>
                                           </select>
                                     </div>
+                                    <div class="form-group">
+                                          <label for="phoneNumber"
+                                                >Phone Number</label
+                                          >
+
+                                          <input
+                                                type="tel"
+                                                id="phoneNumber"
+                                                name="phoneNumber"
+                                                placeholder="Masukkan nomor telepon Anda"
+                                                maxlength="20"
+                                                required
+                                                pattern="[0-9]{10,15}"
+                                          />
+                                    </div>
 
                                     <div class="form-group">
                                           <label for="message">Pesan</label>
@@ -382,9 +406,18 @@
                                                 name="message"
                                                 rows="5"
                                                 placeholder="Tuliskan pesan atau detail proyek Anda di sini..."
+                                                maxlength="200"
+                                                minlength="10"
                                                 required
                                           ></textarea>
                                     </div>
+                                    <input
+                                          type="text"
+                                          name="website_trap"
+                                          style="display: none !important"
+                                          tabindex="-1"
+                                          autocomplete="off"
+                                    />
 
                                     <button
                                           type="submit"

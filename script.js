@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
             galleryItem.classList.add("gallery-item");
 
             galleryItem.innerHTML = `
-      <img src="${item.url}" alt="${item.description}" loading="lazy">
+      <img src="${item.url}" alt="${item.description}" loading="lazy" dragable="false">
       <div class="gallery-caption">${item.description}</div>
       `;
 
@@ -22,6 +22,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
             galleryContainer.appendChild(galleryItem);
       });
+});
+// secure photo save
+const toast = document.getElementById("toast");
+let toastTimeOut;
+
+document.addEventListener("contextmenu", (e) => {
+      if (e.target.tagName == "IMG") {
+            toast.classList.add("show");
+            e.preventDefault();
+            clearTimeout(toastTimeOut);
+            toastTimeOut = setTimeout(() => {
+                  toast.classList.remove("show");
+            }, 3000);
+      }
 });
 
 // ==========================================================================

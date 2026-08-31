@@ -1,0 +1,35 @@
+img {
+      user-select: none;
+      -webkit-user-drag: none;
+      -webkit-user-select: none;
+      -ms-user-select: none;
+      -moz-user-select: none;
+}
+.toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-family: sans-serif;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 15px var(--accent-main);
+      opacity: 0;
+      visibility: hidden;
+      transition:
+            opacity 0.3s ease,
+            transform 0.3s ease;
+      z-index: 9999;
+      pointer-events: none;
+}
+
+/* Class aktif saat dimunculkan */
+.toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+}
