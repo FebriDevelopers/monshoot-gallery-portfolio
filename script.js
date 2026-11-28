@@ -1,5 +1,5 @@
 // Parse data string JSON yang diimpor dari data.js
-const galleryData = JSON.parse(galleryJsonString);
+const galleryData = galleryJsonString;
 
 // ==========================================================================
 // LOAD MASONRY GALLERY (PINTEREST STYLE LOOPING)
