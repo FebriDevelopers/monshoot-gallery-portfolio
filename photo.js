@@ -11,7 +11,7 @@ for (let i = 1; i <= 16; i++) {
 for (let x = 1; x <= 10; x++) {
       galleryData.push({
             id: x,
-            url: `./source/gallery/P_Gallery_${String(x).padStart(2, "0")}.jpg`,
+            url: `./source/gallery/semesta#${String(x).padStart(2, "0")}.jpg`,
             description: "Happy Graduate @AdindaPuspaJingga",
       });
 }
