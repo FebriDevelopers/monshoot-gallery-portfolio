@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monshootgallery.netlify.app/sitemap.xml
