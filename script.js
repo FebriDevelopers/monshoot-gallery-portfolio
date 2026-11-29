@@ -1,6 +1,6 @@
 // Parse data string JSON yang diimpor dari data.js
 const galleryData = galleryJsonString;
-
+const galleryRealFile = galleryDownload;
 // ==========================================================================
 // LOAD MASONRY GALLERY (PINTEREST STYLE LOOPING)
 // ==========================================================================
@@ -18,7 +18,9 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
 
             // Event Klik untuk Menampilkan Lightbox Modal
-            galleryItem.addEventListener("click", () => openModal(item));
+            galleryItem.addEventListener("click", () => {
+                  openModal(item, galleryRealFile[item.id - 1]);
+            });
 
             galleryContainer.appendChild(galleryItem);
       });
@@ -47,13 +49,12 @@ const modalDesc = document.getElementById("modal-desc");
 const modalDownload = document.getElementById("modal-download");
 const closeModal = document.querySelector(".close-modal");
 
-function openModal(item) {
+function openModal(item, urlDown) {
       modal.style.display = "flex";
       modalImg.src = item.url;
       modalDesc.textContent = item.description;
-      modalDownload.href = item.url;
+      modalDownload.href = urlDown;
 }
-
 closeModal.addEventListener("click", () => {
       modal.style.display = "none";
 });
