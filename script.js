@@ -13,9 +13,16 @@ document.addEventListener("DOMContentLoaded", () => {
             galleryItem.classList.add("gallery-item");
 
             galleryItem.innerHTML = `
-      <img src="${item.url}" alt="${item.description}" loading="lazy" dragable="false">
-      <div class="gallery-caption">${item.description}</div>
-      `;
+            <img
+                  src="${item.url}"
+                  alt="${item.description}"
+                  width="${item.width}"
+                  height="${item.height}"
+                  style="display: block; max-width: 100%; height: auto;"
+                  loading="eager"
+                  draggable="false"
+>
+            `;
 
             // Event Klik untuk Menampilkan Lightbox Modal
             galleryItem.addEventListener("click", () => {
@@ -70,13 +77,14 @@ window.addEventListener("click", (e) => {
 // ==========================================================================
 const observerOptions = {
       root: null,
-      threshold: 0.15,
+      threshold: 0.05,
 };
 
 const sectionObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
             if (entry.isIntersecting) {
                   entry.target.classList.add("show");
+                  observer.unobserve(entry.target);
             }
       });
 }, observerOptions);
@@ -84,7 +92,6 @@ const sectionObserver = new IntersectionObserver((entries, observer) => {
 document.querySelectorAll(".section-pop").forEach((section) => {
       sectionObserver.observe(section);
 });
-
 // ==========================================================================
 // NAVIGATION HIGHLIGHT ON SCROLL
 // ==========================================================================

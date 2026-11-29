@@ -300,8 +300,10 @@ body {
 
 .gallery-item img {
       width: 100%;
+      max-width: 100%;
       height: auto;
       display: block;
+      object-fit: contain;
 }
 
 .gallery-caption {
@@ -967,32 +969,46 @@ footer {
 /* ==========================================================================
    3. GALLERY SECTION (FIXED RESPONSIVE SIZING)
    ========================================================================== */
+/* GALLERY - MASONRY */
 .masonry-grid {
       column-count: 3;
       column-gap: 1.5rem;
       width: 100%;
-      max-width: 100%; /* Prevents grid overflow */
+      max-width: 100%;
 }
 
 .gallery-item {
       break-inside: avoid;
       margin-bottom: 1.5rem;
       border-radius: 10px;
-      overflow: hidden; /* Clips any wide content escaping the card bounds */
+      overflow: hidden;
       cursor: pointer;
       background-color: var(--card-bg);
       border: 1px solid var(--border-color);
-      width: 100%; /* Keeps item confined to its column width */
+      width: 100%;
       max-width: 100%;
-      transition:
-            transform 0.3s ease,
-            box-shadow 0.3s ease;
+      transition: box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+      box-shadow: var(--shadow);
 }
 
 .gallery-item img {
-      width: 100%;
-      max-width: 100%; /* Prevents wide images from bursting parent elements */
-      height: auto;
       display: block;
-      object-fit: cover; /* Maintains proper aspect ratios inside the frame */
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+}
+/* RESPONSIVE GALLERY */
+@media screen and (max-width: 1024px) {
+      .masonry-grid {
+            column-count: 2;
+      }
+}
+
+@media screen and (max-width: 768px) {
+      .masonry-grid {
+            column-count: 1;
+      }
 }
