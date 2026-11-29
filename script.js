@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
                   width="${item.width}"
                   height="${item.height}"
                   style="display: block; max-width: 100%; height: auto;"
-                  loading="eager"
+                  loading="lazy"
                   draggable="false"
 >
             `;
